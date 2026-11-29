@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T06:26:48Z",
+ "generated": "2026-11-29T06:20:31Z",
  "latest": {
   "pravo-tyumen|russia/tyumen/acts": {
    "attempt": 1,
@@ -13,32 +13,25 @@
    },
    "census": {
     "checked": 1389,
-    "current": 1387,
+    "current": 1389,
     "gone": 0,
-    "held": 1387,
-    "newest_in_repo": "2026-11-13",
-    "pending": 2,
-    "repo": 1387,
+    "held": 1389,
+    "newest_in_repo": "2026-11-27",
+    "pending": 0,
+    "repo": 1389,
     "source_in_scope": 1389
    },
-   "check_id": "ru-pravo-tyumen-20261128T061125Z",
-   "commits": {
-    "count": 2,
-    "from": "b0dd0eda910fc9e42617c723f0d7947b20950c82",
-    "to": "19eb939a2e81f4c5f0715e5b11f0e59255a69eb0"
-   },
+   "check_id": "ru-pravo-tyumen-20261129T060545Z",
+   "commits": null,
    "corpus": "russia/tyumen/acts",
    "error": null,
-   "finished": "2026-11-28T06:12:16Z",
+   "finished": "2026-11-29T06:06:21Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region72: 1389 law-type documents listed (every page read); 1387 held here; 2 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region72: 1389 law-type documents listed (every page read); 1389 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "7200202611270002",
-     "7200202611270004"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -46,29 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "7200202611270002",
-     "7200202611270004"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "1389 law-type documents in block region72; newest published 2026-11-27",
    "source": "pravo-tyumen",
-   "started": "2026-11-28T06:11:25Z",
+   "started": "2026-11-29T06:05:45Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261128-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
