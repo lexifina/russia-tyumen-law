@@ -6,7 +6,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Tyumen Oblast: Official Internet Portal of Legal Information (region72) · `russia/tyumen/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-04 06:05 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-05 06:24 UTC**.
 - Acts held here: 1 400; current at the source: 1 400; changed at the source since the version held here: 0; no longer at the source: 0.
 - Not published: 0 (—); with no reason: 0.
 
