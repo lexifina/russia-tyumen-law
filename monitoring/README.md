@@ -4,18 +4,26 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Tyumen Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-10 00:54 UTC, Tyumen Oblast: Official Internet Portal of Legal Information (region72): 10 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-11 15:06 UTC, Tyumen Oblast: Official Internet Portal of Legal Information (region72): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Tyumen Oblast: Official Internet Portal of Legal Information (region72)](http://publication.pravo.gov.ru/documents/block/region72) | `zakony-<year>/` | daily | 2026-12-10 00:54 UTC | no change | watched |
+| [Tyumen Oblast: Official Internet Portal of Legal Information (region72)](http://publication.pravo.gov.ru/documents/block/region72) | `zakony-<year>/` | daily | 2026-12-10 00:54 UTC | the check failed | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:06](checks/2026-12.md#ru-pravo-tyumen-20261211t150600z) | pravo-tyumen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 14:06](checks/2026-12.md#ru-pravo-tyumen-20261211t140605z) | pravo-tyumen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 13:06](checks/2026-12.md#ru-pravo-tyumen-20261211t130625z) | pravo-tyumen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 12:06](checks/2026-12.md#ru-pravo-tyumen-20261211t120611z) | pravo-tyumen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 11:20](checks/2026-12.md#ru-pravo-tyumen-20261211t112054z) | pravo-tyumen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 10:05](checks/2026-12.md#ru-pravo-tyumen-20261211t100553z) | pravo-tyumen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 09:05](checks/2026-12.md#ru-pravo-tyumen-20261211t090557z) | pravo-tyumen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 05:13](checks/2026-12.md#ru-pravo-tyumen-20261211t051357z) | pravo-tyumen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-10 00:53](checks/2026-12.md#ru-pravo-tyumen-20261210t005334z) | pravo-tyumen | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-09 15:59](checks/2026-12.md#ru-pravo-tyumen-20261209t155933z) | pravo-tyumen | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-08 06:07](checks/2026-12.md#ru-pravo-tyumen-20261208t060741z) | pravo-tyumen | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
