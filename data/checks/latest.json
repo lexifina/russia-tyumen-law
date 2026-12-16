@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-15T15:12:05Z",
+ "generated": "2026-12-16T15:12:23Z",
  "latest": {
   "pravo-tyumen|russia/tyumen/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-tyumen-20261215T150612Z",
+   "check_id": "ru-pravo-tyumen-20261216T150552Z",
    "commits": null,
    "corpus": "russia/tyumen/acts",
    "error": "RuntimeError: russia-tyumen-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-15T15:06:14Z",
+   "finished": "2026-12-16T15:05:53Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-tyumen",
-   "started": "2026-12-15T15:06:12Z",
+   "started": "2026-12-16T15:05:52Z",
    "unexplained": 0,
    "verify": null
   }
