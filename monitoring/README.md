@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Tyumen Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-26 21:11 UTC, Tyumen Oblast: Official Internet Portal of Legal Information (region72): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-29 15:06 UTC, Tyumen Oblast: Official Internet Portal of Legal Information (region72): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 15:05](checks/2026-12.md#ru-pravo-tyumen-20261229t150559z) | pravo-tyumen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 14:06](checks/2026-12.md#ru-pravo-tyumen-20261229t140605z) | pravo-tyumen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 13:05](checks/2026-12.md#ru-pravo-tyumen-20261229t130554z) | pravo-tyumen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 12:08](checks/2026-12.md#ru-pravo-tyumen-20261229t120811z) | pravo-tyumen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 11:05](checks/2026-12.md#ru-pravo-tyumen-20261229t110555z) | pravo-tyumen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 10:05](checks/2026-12.md#ru-pravo-tyumen-20261229t100551z) | pravo-tyumen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 08:05](checks/2026-12.md#ru-pravo-tyumen-20261229t080548z) | pravo-tyumen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 05:12](checks/2026-12.md#ru-pravo-tyumen-20261229t051210z) | pravo-tyumen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-26 21:11](checks/2026-12.md#ru-pravo-tyumen-20261226t211107z) | pravo-tyumen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 08:06](checks/2026-12.md#ru-pravo-tyumen-20261223t080641z) | pravo-tyumen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 05:12](checks/2026-12.md#ru-pravo-tyumen-20261223t051228z) | pravo-tyumen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +128,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-02 06:05](checks/2026-12.md#ru-pravo-tyumen-20261202t060518z) | pravo-tyumen | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-01 06:17](checks/2026-12.md#ru-pravo-tyumen-20261201t061751z) | pravo-tyumen | 10 | 11 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-tyumen-law/compare/4a561dea04b5...29c4909cd0a1) |
 | [2026-11-30 06:04](checks/2026-11.md#ru-pravo-tyumen-20261130t060430z) | pravo-tyumen | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-29 06:05](checks/2026-11.md#ru-pravo-tyumen-20261129t060545z) | pravo-tyumen | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-28 06:11](checks/2026-11.md#ru-pravo-tyumen-20261128t061125z) | pravo-tyumen | 10 | 2 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-tyumen-law/compare/b0dd0eda910f...19eb939a2e81) |
-| [2026-11-27 05:59](checks/2026-11.md#ru-pravo-tyumen-20261127t055922z) | pravo-tyumen | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 
 ## Check it yourself
 
